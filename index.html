@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Nas 🤍</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Floating Background Particles -->
+  <div class="bg-glow"></div>
+  <div id="floating-emojis"></div>
+
+  <!-- Hidden Dual-Song Playlist -->
+  <audio id="bg-music" preload="auto"></audio>
+
+  <!-- PASSWORD GATE SCREEN -->
+  <section id="password-screen" class="screen active">
+    <div class="glass-card lock-box fade-in" id="lock-box">
+      <div class="lock-icon">🌙</div>
+      <h1>For Nas</h1>
+      <p class="subtitle">A quiet space written with honesty, patience, and heart — tomari jonno 🤍</p>
+
+      <div class="input-group">
+        <input type="password" id="pass-input" maxlength="4" inputmode="numeric" placeholder="••••" autocomplete="off" />
+        <button id="unlock-btn">Open</button>
+      </div>
+
+      <p class="hint-text">Hint: Your birth date &amp; month (DDMM)</p>
+      <p id="error-msg" class="error-text"></p>
+    </div>
+  </section>
+
+  <!-- MAIN EXPERIENCE SCREEN -->
+  <main id="main-app" class="hidden">
+
+    <!-- TOP-RIGHT FIXED LARGE AUTO-RUNNING TIMER -->
+    <aside class="timer-widget" id="timer-widget">
+      <div class="timer-header">
+        <span class="pulse-dot"></span>
+        <span>I miss you...</span>
+      </div>
+      <div class="timer-display" id="live-timer">00d : 00h : 00m : 00s</div>
+    </aside>
+
+    <!-- TOP-LEFT MINI MUSIC CONTROLLER -->
+    <aside class="music-widget">
+      <button id="music-toggle" class="music-btn">🎵 Pause</button>
+      <span id="track-label" class="track-label">Track 1/2: Abar Phire Ele</span>
+    </aside>
+
+    <!-- PROGRESS BAR -->
+    <div class="progress-wrapper">
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
+
+    <!-- STORY CONTAINER -->
+    <section class="page-container">
+      <div class="glass-card story-card" id="story-card">
+        <div class="page-meta">
+          <span id="chapter-tag">Chapter 1</span>
+          <span id="page-counter">Page 1 of 40</span>
+        </div>
+
+        <div id="page-emoji" class="page-emoji">🕊️</div>
+        <h2 id="page-title" class="page-title"></h2>
+        <div id="page-body" class="page-body"></div>
+
+        <!-- DYNAMIC INTERACTIVE SLOT -->
+        <div id="interactive-slot" class="interactive-slot"></div>
+        <p id="media-status" class="media-status"></p>
+
+        <!-- NAVIGATION BUTTONS -->
+        <div class="nav-controls">
+          <button id="prev-btn" class="nav-btn secondary" disabled>← Previous</button>
+          <button id="next-btn" class="nav-btn primary">Next →</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
